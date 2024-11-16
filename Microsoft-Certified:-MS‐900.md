@@ -1,1 +1,24 @@
-Microsoft Certified: MS-900
+`Material para o Exame: MS-900 - Microsoft 365 Certified: Fundamentals`
+
+---
+
+## **Microsoft**
+
+- **Trilha Completa:**
+    - [https://learn.microsoft.com/pt-br/training/courses/ms-900t01](https://learn.microsoft.com/pt-br/training/courses/ms-900t01)
+
+## **Curso em Vídeo**
+
+### TFTEC
+
+- **Treinamento da TFTEC:**
+    - [https://tftec.curseduca.pro/aulas/programa-de-certificacao-ms900-microsoft-365-fundamentals](https://tftec.curseduca.pro/aulas/programa-de-certificacao-ms900-microsoft-365-fundamentals)
+
+## **Simulados para o Exame**
+
+- **Microsoft:**
+    - [https://learn.microsoft.com/pt-br/credentials/certifications/microsoft-365-fundamentals/practice](https://learn.microsoft.com/pt-br/credentials/certifications/microsoft-365-fundamentals/practice/assessment?assessment-type=practice&assessmentId=50&practice-assessment-type=certification)
+- **ExamTopics:**
+    - [https://www.examtopics.com/exams/microsoft/ms-900](https://www.examtopics.com/exams/microsoft/ms-900/)
+- **Simulado da Microsoft Azure MS-900:**
+    - [https://roodneymoraes.github.io/certificacoes-microsoft-azure/src/page/ms-900.html](https://roodneymoraes.github.io/certificacoes-microsoft-azure/src/page/ms-900.html)
