@@ -4,7 +4,7 @@
 
 ---
 
-## **Learn Microsoft**
+## **Microsoft**
 
 - **Trilha Completa:**
     - [https://learn.microsoft.com/pt-br/training/courses/az-204t00](https://learn.microsoft.com/pt-br/training/courses/az-204t00)
