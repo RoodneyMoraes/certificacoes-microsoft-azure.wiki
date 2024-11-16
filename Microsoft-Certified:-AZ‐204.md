@@ -1,5 +1,3 @@
-# Microsoft **AZ-204**
-
 `Material para o Exame: AZ-204 - Microsoft Certified: Azure Developer Associate`
 
 ---
