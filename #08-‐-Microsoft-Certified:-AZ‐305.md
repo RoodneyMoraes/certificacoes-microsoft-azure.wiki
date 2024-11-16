@@ -1,1 +1,1 @@
-Estamos ainda em construção!
+Ainda estou me preparando para este exame. Em breve, compartilharei o conteúdo que estudei!
