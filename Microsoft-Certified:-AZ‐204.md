@@ -30,4 +30,4 @@
 - **ExamTopics:**
     - [https://www.examtopics.com/exams/microsoft/az-204/](https://www.examtopics.com/exams/microsoft/az-204/)
 - **Simulados Microsoft Azure AZ-204:**
-    - [https://roodneymoraes.github.io/simulados-microsoft-azure/src/page/az-204.html](https://roodneymoraes.github.io/simulados-microsoft-azure/src/page/az-204.html)
+    - [https://roodneymoraes.github.io/certificacoes-microsoft-azure/src/page/az-204.html](https://roodneymoraes.github.io/certificacoes-microsoft-azure/src/page/az-204.html)
