@@ -1,4 +1,4 @@
-`Material para o Exame: AZ-104 **- Microsoft Azure Administrator**`
+`Material para o Exame: AZ-104 - Microsoft Azure Administrator`
 
 ---
 
