@@ -14,6 +14,11 @@
 - **Treinamento da TFTEC:**
     - [https://tftec.curseduca.pro/aulas/programa-de-certificacao-ms900-microsoft-365-fundamentals](https://tftec.curseduca.pro/aulas/programa-de-certificacao-ms900-microsoft-365-fundamentals)
 
+### Youtube
+
+- **Canal da Cloud:**
+    - [https://www.youtube.com/watch?v=IT58bml2Hj0&list=PLz3hnOImntAM2inib6d4y3fsbmjG4y2bo&ab_channel=CanaldaCloud](https://www.youtube.com/watch?v=IT58bml2Hj0&list=PLz3hnOImntAM2inib6d4y3fsbmjG4y2bo&ab_channel=CanaldaCloud)
+
 ## **Simulados para o Exame**
 
 - **Microsoft:**
