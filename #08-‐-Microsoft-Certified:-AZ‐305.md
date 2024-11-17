@@ -4,7 +4,7 @@
 
 ## **Documentação Oficial da Microsoft**
 
-- **Guia de estudo do Exame AZ-305:**
+- **Guia de Estudo do Exame AZ-305:**
     - [https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/az-305](https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/az-305)
 - **Trilha Completa do Learn da Microsoft:**
     - [https://learn.microsoft.com/pt-br/training/courses/az-305t00](https://learn.microsoft.com/pt-br/training/courses/az-305t00)
