@@ -2,10 +2,16 @@
 
 ---
 
-## **Microsoft**
+## **Documentação Oficial da Microsoft**
 
-- **Trilha Completa:**
+- **Guia de estudo do Exame MS-900:**
+    - [https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/ms-900](https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/ms-900)
+- **Trilha Completa do Learn da Microsoft:**
     - [https://learn.microsoft.com/pt-br/training/courses/ms-900t01](https://learn.microsoft.com/pt-br/training/courses/ms-900t01)
+- **Pontuação do Exame e Relatórios de Pontuação:**
+    - [https://learn.microsoft.com/pt-br/credentials/certifications/exam-scoring-reports](https://learn.microsoft.com/pt-br/credentials/certifications/exam-scoring-reports)
+- **Como Obter a Certificação:**
+    - [https://learn.microsoft.com/pt-br/credentials/certifications/azure-administrator/?practice-assessment-type=certification](https://learn.microsoft.com/pt-br/credentials/certifications/azure-administrator/?practice-assessment-type=certification)
 
 ## **Curso em Vídeo**
 
