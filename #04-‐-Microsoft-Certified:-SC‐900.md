@@ -2,10 +2,16 @@
 
 ---
 
-## **Microsoft**
+## **Documentação Oficial da Microsoft**
 
-- **Trilha Completa:**
+- **Guia de estudo do Exame SC-900:**
+    - [https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/sc-900](https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/sc-900)
+- **Trilha Completa do Learn da Microsoft:**
     - [https://learn.microsoft.com/pt-br/training/courses/sc-900t00](https://learn.microsoft.com/pt-br/training/courses/sc-900t00)
+- **Pontuação do Exame e Relatórios de Pontuação:**
+    - [https://learn.microsoft.com/pt-br/credentials/certifications/exam-scoring-reports](https://learn.microsoft.com/pt-br/credentials/certifications/exam-scoring-reports)
+- **Como Obter a Certificação da SC-900:**
+    - [https://learn.microsoft.com/pt-br/credentials/certifications/security-compliance-and-identity-fundamentals/?practice-assessment-type=certification](https://learn.microsoft.com/pt-br/credentials/certifications/security-compliance-and-identity-fundamentals/?practice-assessment-type=certification)
 
 ## **Curso em Vídeo**
 
