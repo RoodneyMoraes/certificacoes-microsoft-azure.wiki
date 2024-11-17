@@ -4,7 +4,7 @@
 
 ## **Documentação Oficial da Microsoft**
 
-- **Guia de estudo do Exame DP-900:**
+- **Guia de Estudo do Exame DP-900:**
     - [https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/dp-900](https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/dp-900)
 - **Trilha Completa do Learn da Microsoft:**
     - [https://learn.microsoft.com/pt-br/training/courses/dp-900t00](https://learn.microsoft.com/pt-br/training/courses/dp-900t00)
