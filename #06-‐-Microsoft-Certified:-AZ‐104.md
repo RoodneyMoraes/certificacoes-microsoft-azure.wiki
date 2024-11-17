@@ -20,20 +20,6 @@
 - **Treinamento completo preparatório para exame AZ-104 - Administrador do Microsoft Azure com + 500 aulas em + 45 horas:**
     - [https://www.udemy.com/course/certificacao-az-104/](https://www.udemy.com/course/certificacao-az-104/)
     - **Links Importantes sobre AZ-104 - Microsoft Azure Administrator**
-         
-        Algumas certificações exigem somente a aprovação em um exame, enquanto outras exigem a aprovação em diversos.
-        
-        [Seu perfil do Microsoft Learn](https://learn.microsoft.com/pt-br/users)
-        
-        Ao conectar seu perfil de certificação ao Microsoft Learn, é possível agendar e renovar exames, além de compartilhar e imprimir certificados.
-        
-        [Pontuação do exame e relatórios de pontuação](https://learn.microsoft.com/pt-br/credentials/certifications/exam-scoring-reports)
-        
-        Para ser aprovado, é necessário obter uma pontuação de 700 ou mais.
-        
-        [Fazer uma avaliação simulada gratuita](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-104/practice/assessment?assessment-type=practice&assessmentId=21)
-        
-        Teste suas habilidades com perguntas simuladas para ajudar você a se preparar para o exame.
         
         [Laboratorios Oficiais da Microsoft para AZ-104](https://microsoftlearning.github.io/AZ-104-MicrosoftAzureAdministrator/)
         
