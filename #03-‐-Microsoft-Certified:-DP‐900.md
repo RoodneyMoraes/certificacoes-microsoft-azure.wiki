@@ -2,10 +2,16 @@
 
 ---
 
-## **Microsoft**
+## **Documentação Oficial da Microsoft**
 
-- **Trilha Completa:**
+- **Guia de estudo do Exame DP-900:**
+    - [https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/dp-900](https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/dp-900)
+- **Trilha Completa do Learn da Microsoft:**
     - [https://learn.microsoft.com/pt-br/training/courses/dp-900t00](https://learn.microsoft.com/pt-br/training/courses/dp-900t00)
+- **Pontuação do Exame e Relatórios de Pontuação:**
+    - [https://learn.microsoft.com/pt-br/credentials/certifications/exam-scoring-reports](https://learn.microsoft.com/pt-br/credentials/certifications/exam-scoring-reports)
+- **Como Obter a Certificação da DP-900:**
+    - [https://learn.microsoft.com/pt-br/credentials/certifications/azure-data-fundamentals/?practice-assessment-type=certification](https://learn.microsoft.com/pt-br/credentials/certifications/azure-data-fundamentals/?practice-assessment-type=certification)
 
 ## **Curso em Vídeo**
 
