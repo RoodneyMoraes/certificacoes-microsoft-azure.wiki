@@ -4,7 +4,7 @@
 
 ## **Documentação Oficial da Microsoft**
 
-- **Guia de estudo do Exame SC-900:**
+- **Guia de Estudo do Exame SC-900:**
     - [https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/sc-900](https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/sc-900)
 - **Trilha Completa do Learn da Microsoft:**
     - [https://learn.microsoft.com/pt-br/training/courses/sc-900t00](https://learn.microsoft.com/pt-br/training/courses/sc-900t00)
