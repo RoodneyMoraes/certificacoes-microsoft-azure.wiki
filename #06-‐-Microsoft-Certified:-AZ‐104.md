@@ -21,7 +21,7 @@
     - [https://www.udemy.com/course/certificacao-az-104/](https://www.udemy.com/course/certificacao-az-104/)
 - **Links Úteis das Aulas:**
     - **Laboratorios Oficiais da Microsoft para AZ-104**
-    - [https://microsoftlearning.github.io/AZ-104-MicrosoftAzureAdministrator](https://microsoftlearning.github.io/AZ-104-MicrosoftAzureAdministrator)
+      - [https://microsoftlearning.github.io/AZ-104-MicrosoftAzureAdministrator](https://microsoftlearning.github.io/AZ-104-MicrosoftAzureAdministrator)
 
 ### TFTEC
 
