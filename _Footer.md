@@ -1,1 +1,1 @@
-**Referências:** _A base para o meu estudo veio de diversas fontes, incluindo Exame Topics, YouTube, TFTEC, Canal da Cloud e Microsoft_.
+**Referências:** _A base para o meu estudo veio de diversas fontes, incluindo Exame Topics, YouTube, TFTEC, Canal da Cloud e do site oficial da Microsoft_.
