@@ -2,10 +2,16 @@
 
 ---
 
-## **Microsoft**
+## **Documentação Oficial da Microsoft**
 
-- **Trilha Completa:**
+- **Guia de estudo do Exame AZ-204:**
+    - [https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/az-204](https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/az-204)
+- **Trilha Completa do Learn da Microsoft:**
     - [https://learn.microsoft.com/pt-br/training/courses/az-204t00](https://learn.microsoft.com/pt-br/training/courses/az-204t00)
+- **Pontuação do Exame e Relatórios de Pontuação:**
+    - [https://learn.microsoft.com/pt-br/credentials/certifications/exam-scoring-reports](https://learn.microsoft.com/pt-br/credentials/certifications/exam-scoring-reports)
+- **Como Obter a Certificação da AZ-204:**
+    - [https://learn.microsoft.com/pt-br/credentials/certifications/azure-developer/?practice-assessment-type=certification](https://learn.microsoft.com/pt-br/credentials/certifications/azure-developer/?practice-assessment-type=certification)
 
 ## **Curso em Vídeo**
 
