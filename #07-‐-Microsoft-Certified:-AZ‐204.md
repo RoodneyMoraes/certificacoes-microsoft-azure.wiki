@@ -4,7 +4,7 @@
 
 ## **Documentação Oficial da Microsoft**
 
-- **Guia de estudo do Exame AZ-204:**
+- **Guia de Estudo do Exame AZ-204:**
     - [https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/az-204](https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/az-204)
 - **Trilha Completa do Learn da Microsoft:**
     - [https://learn.microsoft.com/pt-br/training/courses/az-204t00](https://learn.microsoft.com/pt-br/training/courses/az-204t00)
