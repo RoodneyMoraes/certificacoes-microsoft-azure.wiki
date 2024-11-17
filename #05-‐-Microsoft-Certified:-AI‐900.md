@@ -4,7 +4,7 @@
 
 ## **Documentação Oficial da Microsoft**
 
-- **Guia de estudo do Exame AI-900:**
+- **Guia de Estudo do Exame AI-900:**
     - [https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/ai-900](https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/ai-900)
 - **Trilha Completa do Learn da Microsoft:**
     - [https://learn.microsoft.com/pt-br/training/courses/ai-900t00](https://learn.microsoft.com/pt-br/training/courses/ai-900t00)
