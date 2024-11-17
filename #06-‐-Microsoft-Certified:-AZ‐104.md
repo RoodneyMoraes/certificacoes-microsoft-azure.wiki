@@ -19,12 +19,9 @@
 
 - **Treinamento completo preparatório para exame AZ-104 - Administrador do Microsoft Azure com + 500 aulas em + 45 horas:**
     - [https://www.udemy.com/course/certificacao-az-104/](https://www.udemy.com/course/certificacao-az-104/)
-    - **Links Importantes sobre AZ-104 - Microsoft Azure Administrator**
-        
-        [Laboratorios Oficiais da Microsoft para AZ-104](https://microsoftlearning.github.io/AZ-104-MicrosoftAzureAdministrator/)
-        
-        Dezenas de laboratorios e demonstracoes oferecidos pela Microsoft sobre assuntos praticos da AZ-104.
-        
+- **Links Úteis das Aulas:**
+    - **Laboratorios Oficiais da Microsoft para AZ-104**
+    - [https://microsoftlearning.github.io/AZ-104-MicrosoftAzureAdministrator](https://microsoftlearning.github.io/AZ-104-MicrosoftAzureAdministrator)
 
 ### TFTEC
 
@@ -41,7 +38,7 @@
     - **Módulo 07:** [Azure Storage](https://forms.office.com/Pages/ResponsePage.aspx?id=wVkDXhB7PkawZLQkVo216WStU0O8qOVEode82j0tPFNUMzVYWFRQSUZLS1FCTlJVUE1RWlhTSzRaOSQlQCN0PWcu)
     - **Módulo 08 e Módulo 09:** [Azure Virtual Machines e Serverless Computing](https://forms.office.com/Pages/ResponsePage.aspx?id=wVkDXhB7PkawZLQkVo216WStU0O8qOVEode82j0tPFNURUdIWjQzOFpGUklPSTJOODlVRlhXMElIMSQlQCN0PWcu)
     - **Módulo 10 e Módulo 11:** [Data Protection e Monitoring](https://forms.office.com/Pages/ResponsePage.aspx?id=wVkDXhB7PkawZLQkVo216WStU0O8qOVEode82j0tPFNUN01WVUpJTTVWQjIzVkdXTjBRMldLWE44TCQlQCN0PWcu)
-- **Links Úteis das Aulas**
+- **Links Úteis das Aulas:**
     - **Link do SSPR no Entra ID:**
         - Registro no SSPR:
             - [https://aka.ms/ssprsetup](https://aka.ms/ssprsetup)
