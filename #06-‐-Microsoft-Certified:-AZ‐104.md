@@ -2,10 +2,16 @@
 
 ---
 
-## **Microsoft**
+## **Documentação Oficial da Microsoft**
 
-- **Trilha Completa:**
+- **Guia de estudo do Exame AZ-104:**
+    - [https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/az-104](https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/az-104)
+- **Trilha Completa do Learn da Microsoft:**
     - [https://learn.microsoft.com/pt-br/training/courses/az-104t00](https://learn.microsoft.com/pt-br/training/courses/az-104t00)
+- **Pontuação do Exame e Relatórios de Pontuação:**
+    - [https://learn.microsoft.com/pt-br/credentials/certifications/exam-scoring-reports](https://learn.microsoft.com/pt-br/credentials/certifications/exam-scoring-reports)
+- **Como Obter a Certificação da AZ-104:**
+    - [https://learn.microsoft.com/pt-br/credentials/certifications/azure-administrator/?practice-assessment-type=certification](https://learn.microsoft.com/pt-br/credentials/certifications/azure-administrator/?practice-assessment-type=certification)
 
 ## **Curso em Vídeo**
 
@@ -14,17 +20,7 @@
 - **Treinamento completo preparatório para exame AZ-104 - Administrador do Microsoft Azure com + 500 aulas em + 45 horas:**
     - [https://www.udemy.com/course/certificacao-az-104/](https://www.udemy.com/course/certificacao-az-104/)
     - **Links Importantes sobre AZ-104 - Microsoft Azure Administrator**
-        
-        [Guia de Estudos oficial da certificação AZ-104 - Microsoft Azure Administator](https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/az-104)
-        
-        Este guia de estudo explica o que esperar do exame e inclui um resumo dos tópicos que ele pode abranger, além de links para recursos adicionais. As informações e os materiais neste documento devem ajudá-lo a se concentrar nos estudos enquanto você se prepara para o exame.
-        
-        [Analisar as habilidades medidas a partir de 26 de outubro de 2023](https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/az-104#skills-measured-as-of-october-26-2023)
-        
-        Esta lista representa as habilidades medidas APÓS a data fornecida. Estude-a para fazer o exame APÓS essa data.
-        
-        [Como obter a certificação](https://learn.microsoft.com/pt-br/credentials/certifications/azure-administrator/)
-        
+         
         Algumas certificações exigem somente a aprovação em um exame, enquanto outras exigem a aprovação em diversos.
         
         [Seu perfil do Microsoft Learn](https://learn.microsoft.com/pt-br/users)
