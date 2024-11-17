@@ -1,0 +1,1 @@
+**Referências:**_ A base para o meu estudo veio de diversas fontes, incluindo Exame Topics, YouTube, TFTEC, Canal da Cloud e Microsoft_.
