@@ -22,11 +22,16 @@
 - **AZ-305 Azure Architect 100% Original Practice Exam - MAY'24**
     - [https://www.udemy.com/course/az305-azure-practice/](https://www.udemy.com/course/az305-azure-practice/)
 
+### Youtube
+
+- **Canal da Cloud:**
+    - [https://www.youtube.com/playlist?list=PLz3hnOImntAPGgvgmk6m3g6uXHAcMhIak&si=TgCSQUyQFCFWJI4s&themeRefresh=1](https://www.youtube.com/playlist?list=PLz3hnOImntAPGgvgmk6m3g6uXHAcMhIak&si=TgCSQUyQFCFWJI4s&themeRefresh=1)
+
 ## **Simulados para o Exame**
 
 - **Microsoft:**
     - [https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-305/practice](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-305/practice/assessment?assessment-type=practice&assessmentId=15)
 - **ExamTopics:**
     - [https://www.examtopics.com/exams/microsoft/az-305/](https://www.examtopics.com/exams/microsoft/az-305/)
-- **Simulados Microsoft Azure AZ-204:**
+- **Simulados Microsoft Azure AZ-305:**
     - [https://roodneymoraes.github.io/certificacoes-microsoft-azure/src/page/az-305.html](https://roodneymoraes.github.io/certificacoes-microsoft-azure/src/page/az-305.html)
