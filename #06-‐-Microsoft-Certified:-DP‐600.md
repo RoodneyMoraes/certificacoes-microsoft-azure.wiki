@@ -4,34 +4,32 @@
 
 ## **Documentação Oficial da Microsoft**
 
-- **Guia de Estudo do Exame AZ-305:**
-    - [https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/az-305](https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/az-305)
+- **Guia de Estudo do Exame DP‐600:**
+    - [https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/dp-600](https://learn.microsoft.com/pt-br/credentials/certifications/resources/study-guides/dp-600)
 - **Trilha Completa do Learn da Microsoft:**
-    - [https://learn.microsoft.com/pt-br/training/courses/az-305t00](https://learn.microsoft.com/pt-br/training/courses/az-305t00)
+    - [https://learn.microsoft.com/pt-br/training/courses/dp-600t00](https://learn.microsoft.com/pt-br/training/courses/dp-600t00)
 - **Pontuação do Exame e Relatórios de Pontuação:**
     - [https://learn.microsoft.com/pt-br/credentials/certifications/exam-scoring-reports](https://learn.microsoft.com/pt-br/credentials/certifications/exam-scoring-reports)
-- **Como Obter a Certificação da AZ-305:**
-    - [https://learn.microsoft.com/pt-br/credentials/certifications/azure-solutions-architect/](https://learn.microsoft.com/pt-br/credentials/certifications/azure-solutions-architect/)
+- **Como Obter a Certificação da DP‐600:**
+    - [https://learn.microsoft.com/pt-br/credentials/certifications/fabric-analytics-engineer-associate/](https://learn.microsoft.com/pt-br/credentials/certifications/fabric-analytics-engineer-associate/)
 
 ## **Curso em Vídeo**
 
-### Udemy
+### Microsoft
 
-- **AZ-305 Azure Architect Design Exam Prep (with AZ-304)**
-    - [https://www.udemy.com/course/az301-azure/](https://www.udemy.com/course/az301-azure/)
-- **AZ-305 Azure Architect 100% Original Practice Exam - MAY'24**
-    - [https://www.udemy.com/course/az305-azure-practice/](https://www.udemy.com/course/az305-azure-practice/)
+- **DP-600 - Série de Treinamentos Sob Demanda Ministrados por Instrutor**
+    - [https://learn.microsoft.com/pt-br/shows/on-demand-instructor-led-training-series/dp-600-module-1](https://learn.microsoft.com/pt-br/shows/on-demand-instructor-led-training-series/dp-600-module-1)
 
 ### Youtube
 
 - **Canal da Cloud:**
-    - [https://www.youtube.com/playlist?list=PLz3hnOImntAPGgvgmk6m3g6uXHAcMhIak&si=TgCSQUyQFCFWJI4s&themeRefresh=1](https://www.youtube.com/playlist?list=PLz3hnOImntAPGgvgmk6m3g6uXHAcMhIak&si=TgCSQUyQFCFWJI4s&themeRefresh=1)
+    - [https://www.youtube.com/watch?v=tIMZ1OEhWzs&ab_channel=CanaldaCloud](https://www.youtube.com/watch?v=tIMZ1OEhWzs&ab_channel=CanaldaCloud)
 
 ## **Simulados para o Exame**
 
 - **Microsoft:**
-    - [https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-305/practice](https://learn.microsoft.com/pt-br/credentials/certifications/exams/az-305/practice/assessment?assessment-type=practice&assessmentId=15)
+    - [https://learn.microsoft.com/pt-br/credentials/certifications/fabric-analytics-engineer-associate/practice](https://learn.microsoft.com/pt-br/credentials/certifications/fabric-analytics-engineer-associate/practice/assessment?assessment-type=practice&assessmentId=90&practice-assessment-type=certification)
 - **ExamTopics:**
-    - [https://www.examtopics.com/exams/microsoft/az-305/](https://www.examtopics.com/exams/microsoft/az-305/)
-- **Simulados Microsoft Azure AZ-305:**
-    - [https://roodneymoraes.github.io/certificacoes-microsoft-azure/src/page/az-305.html](https://roodneymoraes.github.io/certificacoes-microsoft-azure/src/page/az-305.html)
+    - [https://www.examtopics.com/exams/microsoft/dp-600/](https://www.examtopics.com/exams/microsoft/dp-600/)
+- **Simulados Microsoft Azure DP‐600:**
+    - [https://roodneymoraes.github.io/certificacoes-microsoft-azure/src/page/dp-600.html](https://roodneymoraes.github.io/certificacoes-microsoft-azure/src/page/dp-600.html)
